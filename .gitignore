@@ -1,0 +1,12 @@
+# Git portable & zip
+git/
+KUIS_ASAS_PAI_LENGKAP.zip
+mingit.zip
+
+# Python & temporary files
+__pycache__/
+*.pyc
+temp_*
+*.log
+.DS_Store
+Thumbs.db

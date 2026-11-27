@@ -1,0 +1,926 @@
+{
+  "1": {
+    "title": "Pendidikan Agama Islam & Budi Pekerti - Kelas 1 Semester 1",
+    "author": "Di Buat Oleh : Azis Fatoni, S.Pd.I",
+    "cp": "Kurikulum Merdeka Berbasis CP 020 Tahun 2026",
+    "pdfFile": "materi/Materi_PAI_Kelas_1_Semester_1.pdf",
+    "chapters": [
+      {
+        "id": "k1_b1",
+        "number": "BAB 1",
+        "title": "Mengenal & Menulis Huruf Hijaiyah dengan Makhraj yang Benar",
+        "icon": "📖",
+        "tujuan": [
+          "Mengenal 29 huruf hijaiyah dengan benar",
+          "Membaca huruf hijaiyah sesuai makhraj (tempat keluarnya huruf)",
+          "Menulis huruf hijaiyah dengan rapi dan benar",
+          "Membedakan tanda harakat: Fathah (ـَ / a), Kasrah (ـِ / i), Dammah (ـُ / u), Tanwin, Sukun (ـْ), dan Tasydid (ـّ)"
+        ],
+        "ringkasan": [
+          {
+            "sub": "1. Mengapa Belajar Huruf Hijaiyah?",
+            "isi": "Al-Qur'an adalah kitab suci umat Islam yang ditulis dalam bahasa Arab menggunakan huruf hijaiyah. Membaca Al-Qur'an adalah ibadah berpahala besar. Rasulullah saw. bersabda: 'Sebaik-baik kalian adalah orang yang mempelajari Al-Qur'an dan mengajarkannya'."
+          },
+          {
+            "sub": "2. Jumlah Huruf Hijaiyah (29 Huruf)",
+            "isi": "ا ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن هـ و ي",
+            "isArabic": true
+          },
+          {
+            "sub": "3. Mengenal Makhraj Huruf (Tempat Keluar Bunyi)",
+            "isi": "Makhraj adalah tempat keluarnya huruf saat diucapkan: \n• Al-Halq (Tenggorokan): huruf ء, هـ, ع, ح, غ, خ\n• Al-Lisan (Lidah): huruf ت, ث, د, ذ, ر, ز, س, ش, ص, ض, ط, ظ, ك, ق, ل, ن, ي\n• Asy-Syafatain (Dua Bibir): huruf ب, م, و, ف\n• Al-Jauf (Rongga Mulut & Tenggorokan): huruf-huruf Mad (alif, wawu, ya sukun)\n• Al-Khaisyum (Pangkal Hidung): bunyi dengung (Ghunnah)."
+          },
+          {
+            "sub": "4. Tanda Harakat (Tanda Baca Al-Qur'an)",
+            "isi": "• Fathah (ـَ) berbunyi 'A'\n• Kasrah (ـِ) berbunyi 'I'\n• Dammah (ـُ) berbunyi 'U'\n• Sukun (ـْ) tanda mati\n• Tasydid/Syaddah (ـّ) tanda huruf dibaca ganda/ditekan\n• Tanwin (ـً ـٍ ـٌ) berbunyi an, in, un."
+          }
+        ],
+        "poinPenting": [
+          "Huruf hijaiyah ditulis dan dibaca dari arah KANAN ke KIRI.",
+          "Setiap satu huruf Al-Qur'an yang dibaca mendatangkan 10 kebaikan pahala.",
+          "Makhrajul huruf harus dijaga agar arti bacaan tidak berubah."
+        ]
+      },
+      {
+        "id": "k1_b2",
+        "number": "BAB 2",
+        "title": "Meyakini Enam Rukun Iman dalam Kehidupan Sehari-hari",
+        "icon": "🌟",
+        "tujuan": [
+          "Menyebutkan enam Rukun Iman secara berurutan",
+          "Memahami arti beriman kepada Allah Swt. dan ciptaan-Nya",
+          "Menerapkan sikap jujur, disiplin, dan patuh sebagai wujud keimanan"
+        ],
+        "ringkasan": [
+          {
+            "sub": "1. Pengertian Iman",
+            "isi": "Iman artinya meyakini dan percaya dengan sepenuh hati di dalam kalbu, diucapkan dengan lisan, dan diamalkan melalui perbuatan terpuji dalam kehidupan sehari-hari."
+          },
+          {
+            "sub": "2. Urutan 6 Rukun Iman",
+            "isi": "1. Iman kepada Allah Swt. (Maha Pencipta alam semesta)\n2. Iman kepada Malaikat-Malaikat Allah\n3. Iman kepada Kitab-Kitab Allah (Taurat, Zabur, Injil, Al-Qur'an)\n4. Iman kepada Rasul-Rasul Allah (Nabi Muhammad saw. sebagai nabi penutup)\n5. Iman kepada Hari Kiamat (Hari Akhir)\n6. Iman kepada Qada dan Qadar (Takdir baik dan takdir buruk dari Allah Swt.)."
+          },
+          {
+            "sub": "3. Penerapan dalam Keseharian",
+            "isi": "Anak saleh yang beriman kepada Allah akan senantiasa: rajin shalat, selalu berkata jujur walau sendiri karena Allah Maha Melihat, bersyukur atas nikmat sehat, serta menyayangi sesama makhluk ciptaan Allah."
+          }
+        ],
+        "poinPenting": [
+          "Rukun Iman berjumlah 6 perkara.",
+          "Rukun Iman pertama adalah iman kepada Allah Swt.",
+          "Allah menciptakan alam semesta, bumi, langit, matahari, dan seluruh manusia."
+        ]
+      },
+      {
+        "id": "k1_b3",
+        "number": "BAB 3",
+        "title": "Akhlak Terpuji: Mengucapkan Kalimat Subhanallah & Masyallah",
+        "icon": "🌸",
+        "tujuan": [
+          "Mengenal lafal dan arti kalimat tayibah Subhanallah dan Masyallah",
+          "Membiasakan mengucapkannya pada waktu dan keadaan yang tepat",
+          "Menumbuhkan rasa kagum dan cinta hanya kepada kebesaran Allah Swt."
+        ],
+        "ringkasan": [
+          {
+            "sub": "1. Kalimat Tayibah Subhanallah (Tasbih)",
+            "isi": "Lafal: سُبْحَانَ اللهِ (Subḥānallāh)\nArtinya: 'Maha Suci Allah'. Diucapkan saat: menyaksikan kebesaran dan kesucian Allah, melihat sesuatu yang mengherankan, atau saat teringat kekurangan manusia di hadapan kesempurnaan Allah."
+          },
+          {
+            "sub": "2. Kalimat Tayibah Masyallah",
+            "isi": "Lafal: مَا شَاءَ اللهُ (Māsyā Allāh)\nArtinya: 'Apa yang dikehendaki Allah telah terjadi'. Diucapkan saat: melihat sesuatu yang indah, kagum atas keindahan pemandangan, prestasi teman, atau nikmat luar biasa agar terlindung dari rasa iri dengki."
+          }
+        ],
+        "poinPenting": [
+          "Subhanallah disebut kalimat Tasbih (Maha Suci Allah).",
+          "Masyallah diucapkan ketika kagum melihat hal baik, indah, dan menakjubkan.",
+          "Membiasakan kalimat tayibah membuat hati tenang dan dijauhkan dari sifat sombong."
+        ]
+      },
+      {
+        "id": "k1_b4",
+        "number": "BAB 4",
+        "title": "Mengenal Lima Rukun Islam & Memahami Syahadatain",
+        "icon": "🕌",
+        "tujuan": [
+          "Menghafal dan menyebutkan lima Rukun Islam dengan runtut",
+          "Melafalkan dua kalimat syahadat (syahadat tauhid dan syahadat rasul) beserta artinya",
+          "Membiasakan shalat dan perilaku taat sejak masa kecil"
+        ],
+        "ringkasan": [
+          {
+            "sub": "1. Lima Pilar Rukun Islam",
+            "isi": "1. Mengucapkan dua kalimat Syahadat (Syahadatain)\n2. Mendirikan Shalat lima waktu sehari semalam\n3. Membayar Zakat\n4. Menjalankan Ibadah Puasa di bulan Ramadan\n5. Menunaikan ibadah Haji ke Baitullah bagi yang mampu."
+          },
+          {
+            "sub": "2. Bunyi Dua Kalimat Syahadat (Syahadatain)",
+            "isi": "أَشْهَدُ أَنْ لَا إِلٰهَ إِلَّا اللهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللهِ\n'Asyhadu an laa ilaaha illallaah, wa asyhadu anna Muhammadan rasulullaah'\nArtinya: 'Aku bersaksi bahwa tidak ada tuhan selain Allah, dan aku bersaksi bahwa Nabi Muhammad adalah utusan Allah.'",
+            "isArabic": true
+          },
+          {
+            "sub": "3. Syahadat Tauhid & Syahadat Rasul",
+            "isi": "• Syahadat Tauhid: Meyakini keesaan Allah, tiada sekutu bagi-Nya.\n• Syahadat Rasul: Mengakui Nabi Muhammad saw. sebagai utusan dan nabi terakhir panutan umat manusia."
+          }
+        ],
+        "poinPenting": [
+          "Rukun Islam berjumlah 5 pilar.",
+          "Syahadat adalah pintu utama seseorang memeluk agama Islam.",
+          "Shalat lima waktu adalah tiang agama."
+        ]
+      },
+      {
+        "id": "k1_b5",
+        "number": "BAB 5",
+        "title": "Kisah Nabi Adam a.s. dan Meneladani Akhlak Mulia",
+        "icon": "📜",
+        "tujuan": [
+          "Menceritakan kisah penciptaan Nabi Adam a.s. sebagai manusia pertama",
+          "Mengetahui bahwa Iblis menolak bersujud karena sombong",
+          "Meneladani sikap Nabi Adam a.s. yang segera bertobat dan memohon ampun saat bersalah"
+        ],
+        "ringkasan": [
+          {
+            "sub": "1. Nabi Adam a.s. Manusia Pertama",
+            "isi": "Nabi Adam a.s. adalah manusia pertama sekaligus nabi pertama yang diciptakan Allah Swt. dari sari pati tanah. Allah meniupkan ruh dan mengajarkan nama-nama seluruh benda kepada Nabi Adam a.s."
+          },
+          {
+            "sub": "2. Kesombongan Iblis",
+            "isi": "Allah memerintahkan para malaikat dan iblis bersujud hormat kepada Adam. Malaikat taat dan bersujud, sedangkan Iblis menolak karena sombong merasa dirinya lebih mulia (diciptakan dari api, sedangkan Adam dari tanah)."
+          },
+          {
+            "sub": "3. Taubat Nabi Adam a.s. dan Hawa",
+            "isi": "Setelah terbujuk godaan iblis memakan buah terlarang di surga, Nabi Adam dan Siti Hawa segera menyadari kesalahannya. Mereka tidak mencari-cari alasan melainkan langsung memohon ampun kepada Allah dengan penuh rasa penyesalan, dan Allah Maha Pengampun menerima taubat mereka."
+          }
+        ],
+        "poinPenting": [
+          "Nabi Adam a.s. adalah bapak umat manusia (Abul Basyar).",
+          "Sombong dan merasa diri paling hebat adalah sifat tercela Iblis yang dilaknat Allah.",
+          "Jika kita berbuat salah, segeralah meminta maaf dan memohon ampun kepada Allah Swt."
+        ]
+      }
+    ]
+  },
+  "2": {
+    "title": "Pendidikan Agama Islam & Budi Pekerti - Kelas 2 Semester 1",
+    "author": "Di Buat Oleh : Azis Fatoni, S.Pd.I",
+    "cp": "Kurikulum Merdeka Berbasis CP 020 Tahun 2026",
+    "pdfFile": "materi/Materi_PAI_Kelas_2_Semester_1.pdf",
+    "chapters": [
+      {
+        "id": "k2_b1",
+        "number": "BAB 1",
+        "title": "Huruf Hijaiyah Bersambung, Surah An-Nas & Surah Al-Falaq",
+        "icon": "📖",
+        "tujuan": [
+          "Membaca dan menulis huruf hijaiyah bersambung 3 huruf dengan lancar",
+          "Membaca Surah An-Nas dan Surah Al-Falaq dengan tartil",
+          "Memahami pesan pokok memohon perlindungan hanya kepada Allah (Al-Mu'awwidzatain)"
+        ],
+        "ringkasan": [
+          {
+            "sub": "1. Menulis Huruf Hijaiyah Bersambung",
+            "isi": "Bentuk huruf hijaiyah mengalami perubahan saat berada di awal, di tengah, atau di akhir kata. Ada huruf yang bisa menyambung dan disambung, dan ada 6 huruf yang hanya bisa disambung dari depan tetapi tidak bisa menyambung ke huruf setelahnya: (د, ذ, ر, ز, و, ا)."
+          },
+          {
+            "sub": "2. Surah An-Nas (Manusia)",
+            "isi": "Surah ke-114 terdiri dari 6 ayat, diturunkan di Makkah (Makkiyah). Mengajarkan umat Islam berlindung kepada Allah, Raja manusia dan Sembahan manusia, dari bisikan jahat setan yang bersembunyi di dada manusia.",
+            "isArabic": false
+          },
+          {
+            "sub": "3. Surah Al-Falaq (Waktu Subuh)",
+            "isi": "Surah ke-113 terdiri dari 5 ayat. Mengajarkan perlindungan kepada Allah dari kejahatan makhluk, kegelapan malam, sihir, dan orang yang dengki (hasad). Kedua surah ini disebut Al-Mu'awwidzatain."
+          }
+        ],
+        "poinPenting": [
+          "Al-Mu'awwidzatain artinya dua surah pembawa perlindungan (Al-Falaq dan An-Nas).",
+          "Nabi Muhammad saw. rutin membaca Surah Al-Ikhlas, Al-Falaq, dan An-Nas sebelum tidur.",
+          "Hanya Allah Swt. pelindung sejati dari segala godaan dan marabahaya."
+        ]
+      },
+      {
+        "id": "k2_b2",
+        "number": "BAB 2",
+        "title": "Mengenal Asmaul Husna: Ar-Rahman, Ar-Rahim, As-Salam, Al-Mu'min",
+        "icon": "✨",
+        "tujuan": [
+          "Mengartikan 4 nama indah Allah: Ar-Rahman, Ar-Rahim, As-Salam, dan Al-Mu'min",
+          "Meneladani sifat kasih sayang, cinta damai, dan menjaga keamanan sesama"
+        ],
+        "ringkasan": [
+          {
+            "sub": "1. Ar-Rahman (الرَّحْمٰنُ)",
+            "isi": "Artinya: Allah Maha Pengasih. Kasih Allah diberikan kepada seluruh makhluk di dunia, baik yang beriman maupun yang ingkar, berupa oksigen, air, sinar matahari, dan rezeki."
+          },
+          {
+            "sub": "2. Ar-Rahim (الرَّحِيمُ)",
+            "isi": "Artinya: Allah Maha Penyayang. Kasih sayang istimewa Allah yang dikhususkan bagi hamba-hamba-Nya yang beriman di dunia dan di akhirat berupa surga."
+          },
+          {
+            "sub": "3. As-Salam (السَّلَامُ)",
+            "isi": "Artinya: Allah Maha Memberi Kesejahteraan dan Keselamatan. Kita meneladaninya dengan selalu menebarkan salam dan menjaga perdamaian."
+          },
+          {
+            "sub": "4. Al-Mu'min (المُؤْمِنُ)",
+            "isi": "Artinya: Allah Maha Memberi Keamanan. Meneladaninya dengan tidak mengganggu teman dan membuat lingkungan sekitar merasa aman."
+          }
+        ],
+        "poinPenting": [
+          "Asmaul Husna adalah 99 nama-nama Allah Swt. yang maha indah dan agung.",
+          "Siswa saleh menebarkan salam dan senyum ramah kepada guru dan teman.",
+          "Menyayangi hewan dan tanaman adalah wujud meneladani Ar-Rahman."
+        ]
+      },
+      {
+        "id": "k2_b3",
+        "number": "BAB 3",
+        "title": "Akhlak Terpuji: Pola Hidup Bersih & Sehat",
+        "icon": "🧼",
+        "tujuan": [
+          "Memahami bahwa kebersihan adalah bagian penting dari ajaran Islam",
+          "Mempraktikkan cara mencuci tangan, menggosok gigi, dan menjaga kebersihan badan serta lingkungan",
+          "Membiasakan pola makan bergizi halal dan tidur teratur"
+        ],
+        "ringkasan": [
+          {
+            "sub": "1. Kebersihan Sebagian dari Iman",
+            "isi": "Rasulullah saw. bersabda: 'Kebersihan itu sebagian dari iman' (At-Tuhūru syathrul īmān). Allah Swt. menyukai hamba-hamba-Nya yang senantiasa menjaga kesucian diri dan lingkungannya."
+          },
+          {
+            "sub": "2. Menjaga Kebersihan Tubuh",
+            "isi": "Mandi 2 kali sehari, memotong kuku yang panjang dan kotor pada hari Jumat, mencuci tangan memakai sabun sebelum dan sesudah makan, serta menggosok gigi secara teratur."
+          },
+          {
+            "sub": "3. Menjaga Kebersihan Lingkungan",
+            "isi": "Membuang sampah pada tempatnya, merapikan tempat tidur sendiri setiap pagi, serta menjaga kebersihan ruang kelas dan halaman sekolah."
+          }
+        ],
+        "poinPenting": [
+          "Islam sangat mencintai kebersihan lahiriah dan batiniah.",
+          "Badan yang bersih dan sehat menjadikan kita bersemangat menuntut ilmu dan beribadah.",
+          "Kuku yang kotor dapat menjadi sarang kuman dan penyakit."
+        ]
+      },
+      {
+        "id": "k2_b4",
+        "number": "BAB 4",
+        "title": "Ketentuan Shalat Fardu: Gerakan dan Bacaan Shalat",
+        "icon": "🕌",
+        "tujuan": [
+          "Menyebutkan nama-nama shalat fardu 5 waktu beserta jumlah rakaatnya",
+          "Mempraktikkan urutan gerakan shalat mulai Takbiratul Ihram hingga Salam",
+          "Menghafal bacaan shalat dengan tartil dan benar"
+        ],
+        "ringkasan": [
+          {
+            "sub": "1. Shalat Lima Waktu & Jumlah Rakaat",
+            "isi": "• Subuh: 2 rakaat (waktu fajar)\n• Zuhur: 4 rakaat (tengah hari)\n• Asar: 4 rakaat (sore hari)\n• Maghrib: 3 rakaat (saat terbenam matahari)\n• Isya: 4 rakaat (malam hari).\nTotal keseluruhan: 17 rakaat setiap hari."
+          },
+          {
+            "sub": "2. Urutan Gerakan Shalat",
+            "isi": "1. Berdiri tegak menghadap kiblat dan berniat\n2. Takbiratul Ihram (mengangkat tangan mengucap Allāhu Akbar)\n3. Bersedekap dan membaca Doa Iftitah, Surah Al-Fatihah, dan ayat pendek\n4. Rukuk dengan tuma'ninah\n5. I'tidal (bangkit dari rukuk)\n6. Sujud dua kali diselingi Duduk di Antara Dua Sujud\n7. Duduk Tasyahud (Tahiyat) Awal dan Akhir\n8. Mengucap Salam sambil menoleh ke kanan lalu ke kiri."
+          }
+        ],
+        "poinPenting": [
+          "Shalat fardu hukumnya fardhu 'ain (wajib atas setiap muslim yang baligh).",
+          "Membaca Surah Al-Fatihah adalah rukun shalat yang wajib dibaca di setiap rakaat.",
+          "Tuma'ninah artinya diam sejenak dengan tenang pada setiap gerakan shalat."
+        ]
+      },
+      {
+        "id": "k2_b5",
+        "number": "BAB 5",
+        "title": "Kisah Nabi Nuh a.s. dan Keteladanan Kesabarannya",
+        "icon": "⛵",
+        "tujuan": [
+          "Menceritakan ketabahan dakwah Nabi Nuh a.s. selama ratusan tahun",
+          "Mengetahui mukjizat pembuatan bahtera besar di atas bukit",
+          "Meneladani sifat pantang menyerah, sabar, dan setia kepada perintah Allah"
+        ],
+        "ringkasan": [
+          {
+            "sub": "1. Kesabaran Dakwah Nabi Nuh a.s.",
+            "isi": "Nabi Nuh a.s. berdakwah mengajak kaumnya menyembah Allah selama kurang lebih 950 tahun. Walaupun diejek, dihina, dan hanya sedikit pengikutnya dari kalangan orang miskin, beliau tetap sabar dan tawakal."
+          },
+          {
+            "sub": "2. Perintah Membuat Bahtera (Kapal Besar)",
+            "isi": "Allah memerintahkan Nabi Nuh a.s. membuat kapal besar di atas bukit. Kaum kafir menertawakannya, namun Nabi Nuh tetap patuh. Ketika banjir bandang datang menenggelamkan bumi, hanya orang-orang beriman dan sepasang hewan yang selamat di dalam bahtera."
+          },
+          {
+            "sub": "3. Pelajaran dari Kisah Kan'an",
+            "isi": "Putra Nabi Nuh a.s. bernama Kan'an menolak naik ke perahu dan memilih lari ke puncak gunung. Kan'an akhirnya tenggelam karena kekafirannya. Ini mengajarkan bahwa hidayah dan keselamatan hanya milik Allah Swt."
+          }
+        ],
+        "poinPenting": [
+          "Nabi Nuh a.s. termasuk rasul Ulul 'Azmi (memiliki ketabahan luar biasa).",
+          "Sifat utama Nabi Nuh a.s. adalah sangat sabar dan taat menjalankan perintah Allah.",
+          "Kesombongan terhadap peringatan Allah berujung pada penyesalan dan kehancuran."
+        ]
+      }
+    ]
+  },
+  "3": {
+    "title": "Pendidikan Agama Islam & Budi Pekerti - Kelas 3 Semester 1",
+    "author": "Di Buat Oleh : Azis Fatoni, S.Pd.I",
+    "cp": "Kurikulum Merdeka Berbasis CP 020 Tahun 2026",
+    "pdfFile": "materi/Materi_PAI_Kelas_3_Semester_1.pdf",
+    "chapters": [
+      {
+        "id": "k3_b1",
+        "number": "BAB 1",
+        "title": "Hukum Tajwid Mad Thabi'i & Kandungan Surah Al-Kautsar",
+        "icon": "📖",
+        "tujuan": [
+          "Menjelaskan pengertian dan huruf Mad Thabi'i (Mad Asli)",
+          "Mempraktikkan cara membaca Mad Thabi'i dengan panjang 2 harakat (1 alif)",
+          "Membaca, menerjemahkan, dan memahami pesan Surah Al-Kautsar"
+        ],
+        "ringkasan": [
+          {
+            "sub": "1. Pengertian Mad Thabi'i",
+            "isi": "Mad artinya panjang, Thabi'i artinya biasa/alami. Huruf Mad Thabi'i ada 3:\n1. Alif (ا) didahului huruf berharakat Fathah\n2. Wawu sukun (وْ) didahului huruf berharakat Dammah\n3. Ya sukun (يْ) didahului huruf berharakat Kasrah.\nPanjang bacaannya adalah 1 alif atau 2 harakat (dua ketukan)."
+          },
+          {
+            "sub": "2. Surah Al-Kautsar (Nikmat yang Berlimpah)",
+            "isi": "Surah ke-108, terdiri atas 3 ayat, terpendek dalam Al-Qur'an. \n• Ayat 1: Allah telah memberikan nikmat yang sangat banyak (Al-Kautsar).\n• Ayat 2: Perintah shalat karena Allah dan berkurban (Nahar).\n• Ayat 3: Orang-orang yang membenci Rasulullah saw. adalah orang yang terputus (dari rahmat Allah)."
+          }
+        ],
+        "poinPenting": [
+          "Membaca Mad Thabi'i tidak boleh terlalu panjang atau terlalu pendek (pas 2 harakat).",
+          "Wujud syukur atas nikmat Allah adalah dengan shalat ikhlas dan bersedekah/berkurban.",
+          "Surah Al-Kautsar menegaskan kemuliaan dan pembelaan Allah kepada Nabi Muhammad saw."
+        ]
+      },
+      {
+        "id": "k3_b2",
+        "number": "BAB 2",
+        "title": "20 Sifat Wajib & 20 Sifat Mustahil bagi Allah Swt.",
+        "icon": "👑",
+        "tujuan": [
+          "Menyebutkan dan memahami 20 Sifat Wajib Allah (Wujud, Qidam, Baqa, dst.)",
+          "Mengetahui 20 Sifat Mustahil kebalikan dari sifat wajib (Adam, Huduts, Fana, dst.)",
+          "Meyakini sifat Jaiz Allah Swt."
+        ],
+        "ringkasan": [
+          {
+            "sub": "1. Pengertian Sifat Wajib & Mustahil",
+            "isi": "• Sifat Wajib: Sifat kesempurnaan yang pasti ada pada Dzat Allah Swt.\n• Sifat Mustahil: Sifat kekurangan yang tidak mungkin ada pada Allah Swt.\n• Sifat Jaiz: Kebebasan Allah untuk menciptakan atau tidak menciptakan sesuatu sesuai kehendak-Nya."
+          },
+          {
+            "sub": "2. Beberapa Sifat Wajib Pokok",
+            "isi": "• Wujud (Ada) lawan Adam (Tiada)\n• Qidam (Terdahulu tanpa awal) lawan Huduts (Baru/ada permulaan)\n• Baqa (Kekal abadi) lawan Fana (Rusak/binasa)\n• Mukhalafatu lil hawaditsi (Berbeda dengan makhluk) lawan Mumatsalatu lil hawaditsi (Serupa makhluk)\n• Qiyamuhu binafsihi (Berdiri sendiri tanpa bantuan) lawan Ihtiyaj ilaghairihi (Butuh bantuan)\n• Wahdaniyah (Esa/Tunggal) lawan Ta'addud (Berbilang/lebih dari satu)\n• Hayat (Maha Hidup), 'Ilmu (Maha Mengetahui), Sama' (Maha Mendengar), Bashar (Maha Melihat), Kalam (Maha Berfirman)."
+          }
+        ],
+        "poinPenting": [
+          "Sifat Wajib Allah berjumlah 20 sifat.",
+          "Sifat Mustahil Allah juga berjumlah 20 sifat.",
+          "Allah tidak beranak dan tidak diperanakkan, tiada sesuatu pun yang serupa dengan-Nya."
+        ]
+      },
+      {
+        "id": "k3_b3",
+        "number": "BAB 3",
+        "title": "Akhlak Terpuji: Husnuzan & Menjauhi Suuzan",
+        "icon": "💖",
+        "tujuan": [
+          "Menjelaskan pengertian Husnuzan (berbaik sangka) dan macam-macamnya",
+          "Memahami bahaya dan dosa Suuzan (berburuk sangka)",
+          "Menerapkan sikap selalu berpikir positif kepada Allah, sesama, dan diri sendiri"
+        ],
+        "ringkasan": [
+          {
+            "sub": "1. Pengertian Husnuzan (Berbaik Sangka)",
+            "isi": "Husnuzan berasal dari kata husnu (baik) dan zhan (sangkaan). Yaitu cara pandang positif, hati yang bersih dari kecurigaan tanpa bukti. Terbagi atas:\n• Husnuzan kepada Allah: Yakin bahwa setiap takdir Allah adalah yang terbaik.\n• Husnuzan kepada diri sendiri: Percaya diri dan optimis berusaha.\n• Husnuzan kepada orang lain: Menghargai niat baik teman dan tidak gampang menuduh."
+          },
+          {
+            "sub": "2. Bahaya Suuzan (Berburuk Sangka)",
+            "isi": "Suuzan adalah menduga-duga keburukan orang lain tanpa dasar yang jelas. Allah berfirman dalam QS. Al-Hujurat ayat 12: 'Jauhilah kebanyakan berprasangka, sesungguhnya sebagian prasangka itu dosa'. Suuzan memicu permusuhan, iri hati, dan ghibah."
+          }
+        ],
+        "poinPenting": [
+          "Husnuzan menumbuhkan ketenangan jiwa dan mempererat tali persaudaraan.",
+          "Jangan mudah mempercayai desas-desus atau berita bohong (hoaks).",
+          "Jika melihat kebaikan orang lain bersyukurlah, jika melihat kekurangan doakanlah kebaikan."
+        ]
+      },
+      {
+        "id": "k3_b4",
+        "number": "BAB 4",
+        "title": "Mengenal dan Mempraktikkan Azan & Iqamah",
+        "icon": "📢",
+        "tujuan": [
+          "Menjelaskan arti, sejarah, dan fungsi panggilan Azan dan Iqamah",
+          "Menghafal lafal Azan, lafal Iqamah, dan doa setelah mendengar azan",
+          "Mengetahui adab muazin dan pendengar azan"
+        ],
+        "ringkasan": [
+          {
+            "sub": "1. Pengertian Azan dan Iqamah",
+            "isi": "• Azan: Pemberitahuan dengan lafal khusus bahwa waktu shalat fardu telah tiba, sekaligus ajakan shalat berjamaah di masjid.\n• Iqamah: Tanda bahwa shalat fardu berjamaah akan segera dimulai dan jamaah diminta merapatkan serta meluruskan shaf."
+          },
+          {
+            "sub": "2. Adab Mendengar Azan",
+            "isi": "Menghentikan obrolan, mendengarkan dengan saksama, menirukan setiap lafal yang diucapkan muazin, kecuali pada lafal 'Hayya 'alash-shalah' dan 'Hayya 'alal-falah' dijawab dengan 'Lā haula wa lā quwwata illā billāhil 'aliyyil 'azhīm'. Lalu berdoa setelah azan selesai."
+          },
+          {
+            "sub": "3. Muazin Pertama dalam Islam",
+            "isi": "Sahabat mulia Bilal bin Rabah r.a. yang memiliki suara merdu dan keteguhan iman luar biasa adalah muazin pertama yang ditunjuk langsung oleh Rasulullah saw."
+          }
+        ],
+        "poinPenting": [
+          "Lafal 'Ash-shalātu khairum minan-naum' hanya ada pada azan Subuh (artinya: Shalat lebih baik daripada tidur).",
+          "Menjawab azan dan berdoa sesudahnya mendatangkan syafaat Rasulullah saw. di hari kiamat.",
+          "Meluruskan dan merapatkan shaf shalat adalah bagian dari kesempurnaan shalat berjamaah."
+        ]
+      },
+      {
+        "id": "k3_b5",
+        "number": "BAB 5",
+        "title": "Kisah Kelahiran dan Masa Kanak-Kanak Nabi Muhammad saw.",
+        "icon": "🌙",
+        "tujuan": [
+          "Menceritakan peristiwa bersejarah kelahiran Nabi Muhammad saw. pada Tahun Gajah",
+          "Mengenal silsilah dan pengasuh Nabi: Aminah, Halimah As-Sa'diyah, Abdul Muthalib, dan Abu Thalib",
+          "Meneladani sifat jujur, mandiri, dan berakhlak mulia Nabi sejak masa kanak-kanak"
+        ],
+        "ringkasan": [
+          {
+            "sub": "1. Kelahiran Nabi Muhammad saw.",
+            "isi": "Nabi Muhammad saw. lahir pada hari Senin, 12 Rabiul Awwal Tahun Gajah (571 M) di kota Makkah. Dinamakan Tahun Gajah karena bertepatan dengan peristiwa tentara bergajah pimpinan Abrahah yang hendak menghancurkan Ka'bah namun dihancurkan burung Ababil."
+          },
+          {
+            "sub": "2. Masa Pengasuhan",
+            "isi": "Ayah beliau, Abdullah, wafat saat nabi masih dalam kandungan. Beliau disusui dan diasuh di desa pedalaman oleh Halimah As-Sa'diyah. Usia 6 tahun, ibunda beliau (Siti Aminah) wafat. Beliau kemudian diasuh oleh kakeknya Abdul Muthalib (hingga usia 8 tahun), lalu oleh pamannya Abu Thalib."
+          },
+          {
+            "sub": "3. Akhlak Mandiri dan Gelar Al-Amin",
+            "isi": "Sejak kecil Nabi Muhammad saw. gemar bekerja keras menggembala kambing dan ikut berdagang ke negeri Syam bersama pamannya. Karena kejujuran dan amanah beliau yang luar biasa dalam berdagang, beliau dipercaya seluruh penduduk Makkah dan dijuluki Al-Amin (orang yang sangat terpercaya)."
+          }
+        ],
+        "poinPenting": [
+          "Nabi Muhammad saw. lahir dalam keadaan yatim.",
+          "Gelar Al-Amin diberikan karena beliau tidak pernah berbohong seumur hidupnya.",
+          "Meneladani Nabi sejak kecil: mandiri, menghormati pengasuh, dan senantiasa jujur."
+        ]
+      }
+    ]
+  },
+  "4": {
+    "title": "Pendidikan Agama Islam & Budi Pekerti - Kelas 4 Semester 1",
+    "author": "Di Buat Oleh : Azis Fatoni, S.Pd.I",
+    "cp": "Kurikulum Merdeka Berbasis CP 020 Tahun 2026",
+    "pdfFile": "materi/Materi_PAI_Kelas_4_Semester_1.pdf",
+    "chapters": [
+      {
+        "id": "k4_b1",
+        "number": "BAB 1",
+        "title": "Tajwid Idgham (Bi Ghunnah & Bila Ghunnah) serta Surah An-Nasr",
+        "icon": "📖",
+        "tujuan": [
+          "Membedakan hukum bacaan Idgham Bi Ghunnah (melebur berdengung) dan Idgham Bila Ghunnah (melebur tanpa dengung)",
+          "Membaca dan menghafal Surah An-Nasr dengan tartil",
+          "Memahami pesan pertolongan Allah dan perintah bertasbih saat meraih kemenangan"
+        ],
+        "ringkasan": [
+          {
+            "sub": "1. Hukum Idgham Bi Ghunnah (Berdengung)",
+            "isi": "Terjadi jika Nun Sukun (نْ) atau Tanwin (ـً ـٍ ـٌ) bertemu 4 huruf: ي (ya), ن (nun), م (mim), و (wawu) - disingkat YANMU. Cara membaca: suara nun/tanwin dimasukkan ke huruf berikutnya disertai dengung sepanjang 2 harakat."
+          },
+          {
+            "sub": "2. Hukum Idgham Bila Ghunnah (Tanpa Dengung)",
+            "isi": "Terjadi jika Nun Sukun atau Tanwin bertemu 2 huruf: ل (lam) dan ر (ra). Cara membaca: suara nun/tanwin melebur ke huruf lam atau ra secara penuh tanpa ada dengungan sama sekali."
+          },
+          {
+            "sub": "3. Surah An-Nasr (Pertolongan)",
+            "isi": "Surah ke-110 terdiri atas 3 ayat. Menceritakan kabar gembira datangnya pertolongan Allah dan kemenangan atas kota Makkah (Fathu Makkah), di mana manusia berbondong-bondong masuk agama Islam. Allah memerintahkan bertasbih, memuji-Nya, dan memohon ampunan (istighfar)."
+          }
+        ],
+        "poinPenting": [
+          "Huruf Idgham Bi Ghunnah ada 4 (ي, ن, م, و).",
+          "Huruf Idgham Bila Ghunnah ada 2 (ل, ر).",
+          "Ketika meraih kesuksesan, seorang muslim dilarang sombong, melainkan harus bersujud syukur dan beristighfar."
+        ]
+      },
+      {
+        "id": "k4_b2",
+        "number": "BAB 2",
+        "title": "Asmaul Husna: Al-Ghaffar, Al-Wahhab, Al-Fattah, Al-Latif",
+        "icon": "✨",
+        "tujuan": [
+          "Memahami makna Al-Ghaffar (Maha Pengampun), Al-Wahhab (Maha Pemberi Karunia), Al-Fattah (Maha Pembuka Rahmat), Al-Latif (Maha Lembut)",
+          "Meneladani sifat memaafkan kesalahan orang lain dan gemar berbagi hadiah"
+        ],
+        "ringkasan": [
+          {
+            "sub": "1. Al-Ghaffar (الغَفَّارُ)",
+            "isi": "Artinya: Allah Maha Pengampun berulang kali. Allah menutup aib hamba-Nya dan mengampuni dosa orang-orang yang bertaubat dengan tulus. Teladan: Mudah memaafkan kesalahan teman."
+          },
+          {
+            "sub": "2. Al-Wahhab (الوَهَّابُ)",
+            "isi": "Artinya: Allah Maha Pemberi tanpa mengharap imbalan apa pun. Teladan: Suka memberi sedekah, meminjamkan alat tulis, dan menolong tanpa pamrih."
+          },
+          {
+            "sub": "3. Al-Fattah (الفَتَّاحُ)",
+            "isi": "Artinya: Allah Maha Membuka pintu kebaikan, rezeki, jalan keluar saat kesulitan, dan pembuka hati manusia menerima petunjuk."
+          },
+          {
+            "sub": "4. Al-Latif (اللَّطِيفُ)",
+            "isi": "Artinya: Allah Maha Lembut dan Maha Mengetahui hal-hal yang paling tersembunyi. Teladan: Berbicara santun, bersikap lemah lembut, dan tidak kasar."
+          }
+        ],
+        "poinPenting": [
+          "Jangan pernah berputus asa dari ampunan Allah Swt.",
+          "Sifat Al-Wahhab mendidik kita menjadi pribadi dermawan.",
+          "Meneladani Al-Latif: bertutur kata sopan kepada orang tua, guru, dan teman."
+        ]
+      },
+      {
+        "id": "k4_b3",
+        "number": "BAB 3",
+        "title": "Akhlak Terpuji kepada Keluarga Inti & Kerabat Lainnya",
+        "icon": "👨‍👩‍👧‍👦",
+        "tujuan": [
+          "Menjelaskan kewajiban berbakti kepada kedua orang tua (Birrul Walidain)",
+          "Menerapkan adab bergaul yang rukun kepada kakak, adik, dan kerabat (silaturahmi)",
+          "Membiasakan membantu pekerjaan rumah dan mendoakan kebaikan orang tua"
+        ],
+        "ringkasan": [
+          {
+            "sub": "1. Berbakti kepada Orang Tua (Birrul Walidain)",
+            "isi": "Ibu telah mengandung, melahirkan, dan menyusui kita dengan susah payah, ayah bekerja keras membanting tulang mencari nafkah halal. Wajib bagi anak untuk patuh, tidak berkata 'ah' atau membantah dengan kasar, bertutur kata mulia, serta mendoakan mereka setiap selesai shalat: 'Rabbighfir lī wa liwālidayya warhamhumā kamā rabbayānī shaghīrā'."
+          },
+          {
+            "sub": "2. Rukun dengan Saudara & Kerabat",
+            "isi": "Menghormati kakak yang lebih tua, menyayangi adik yang lebih kecil, tidak berebut mainan, saling berbagi makanan, dan gemar menyambung tali silaturahmi dengan paman, bibi, kakek, dan nenek."
+          }
+        ],
+        "poinPenting": [
+          "Ridha Allah terletak pada ridha kedua orang tua, dan murka Allah ada pada murka orang tua.",
+          "Silaturahmi dengan kerabat dapat meluaskan rezeki dan memperpanjang umur yang berkah.",
+          "Menghormati yang lebih tua dan menyayangi yang lebih muda adalah ciri umat Nabi Muhammad saw."
+        ]
+      },
+      {
+        "id": "k4_b4",
+        "number": "BAB 4",
+        "title": "Shalat Sunah Rawatib, Shalat Dhuha, dan Shalat Tahajud",
+        "icon": "🕌",
+        "tujuan": [
+          "Memahami ketentuan dan keutamaan Shalat Sunah Rawatib (Muakkad dan Ghairu Muakkad)",
+          "Mempraktikkan Shalat Sunah Dhuha sebagai wujud sedekah persendian dan pembuka rezeki",
+          "Mengetahui tata cara Shalat Sunah Tahajud (Qiyamul Lail) di sepertiga malam"
+        ],
+        "ringkasan": [
+          {
+            "sub": "1. Shalat Sunah Rawatib",
+            "isi": "Shalat sunah yang mengiringi shalat fardu 5 waktu, dikerjakan sebelum shalat fardu (Qabliyah) atau sesudah shalat fardu (Ba'diyah). Berfungsi menyempurnakan kekurangan shalat fardu. Yang sangat dianjurkan (Mu'akkad) ada 10 atau 12 rakaat."
+          },
+          {
+            "sub": "2. Shalat Dhuha",
+            "isi": "Dikerjakan saat matahari mulai naik setinggi tombak (sekitar jam 07.00 pagi) hingga menjelang waktu zuhur. Minimal 2 rakaat. Keutamaannya sebagai wujud syukur atas 360 persendian tubuh dan memperlancar rezeki yang berkah."
+          },
+          {
+            "sub": "3. Shalat Tahajud",
+            "isi": "Shalat sunah malam hari yang dikerjakan setelah tidur malam terlebih dahulu, waktu terbaik pada sepertiga malam terakhir. Allah Swt. menjanjikan tempat terpuji (Maqaman Mahmuda) bagi hamba-Nya yang rajin bertahajud."
+          }
+        ],
+        "poinPenting": [
+          "Shalat Rawatib Subuh (2 rakaat fajar) keutamaannya lebih baik daripada dunia dan seisinya.",
+          "Shalat Dhuha dikerjakan di waktu pagi sebelum zuhur.",
+          "Shalat Tahajud wajib didahului tidur walaupun sejenak."
+        ]
+      },
+      {
+        "id": "k4_b5",
+        "number": "BAB 5",
+        "title": "Nabi Muhammad saw. Diangkat Menjadi Rasul & Dakwah Makkah",
+        "icon": "📜",
+        "tujuan": [
+          "Menceritakan peristiwa turunnya wahyu pertama (Surah Al-'Alaq 1-5) di Gua Hira",
+          "Memahami tahapan dakwah Nabi di Makkah: dakwah sembunyi-sembunyi dan terang-terangan",
+          "Meneladani kesabaran Rasulullah saw. dan para sahabat menghadapi boikot kafir Quraisy"
+        ],
+        "ringkasan": [
+          {
+            "sub": "1. Turunnya Wahyu Pertama di Gua Hira",
+            "isi": "Pada malam 17 Ramadan saat berusia 40 tahun, Nabi Muhammad saw. bertahannuts di Gua Hira. Malaikat Jibril datang membawa wahyu pertama, yaitu Surah Al-'Alaq ayat 1-5 yang diawali kata 'Iqra'' (Bacalah!). Peristiwa ini menandai diangkatnya beliau menjadi Nabi dan Rasul."
+          },
+          {
+            "sub": "2. Dakwah Sembunyi-Sembunyi (Sirriyah)",
+            "isi": "Berlangsung selama 3 tahun di rumah sahabat Al-Arqam bin Abi Al-Arqam (Darul Arqam). Orang-orang pertama yang masuk Islam disebut As-Sabiqunal Awwalun: Khadijah (wanita pertama), Ali bin Abi Thalib (anak-anak), Abu Bakar Ash-Shiddiq (laki-laki dewasa), dan Zaid bin Haritsah (bekas budak)."
+          },
+          {
+            "sub": "3. Dakwah Terang-Terangan (Jahriyyah) & Ketabahan Para Sahabat",
+            "isi": "Setelah turun Surah Al-Hijr ayat 94, Nabi berdakwah secara terbuka di Bukit Shafa. Beliau dan para sahabat (seperti Bilal bin Rabah, keluarga Yasir) mengalami siksaan pedih, ejekan, hingga pemboikotan ekonomi selama 3 tahun, namun keimanan mereka tidak pernah luntur."
+          }
+        ],
+        "poinPenting": [
+          "Wahyu pertama adalah QS. Al-'Alaq ayat 1-5 yang memerintahkan membaca dan belajar.",
+          "As-Sabiqunal Awwalun adalah kelompok sahabat pertama yang memeluk Islam.",
+          "Keteladanan dakwah Makkah: ketabahan baja dalam mempertahankan akidah tauhid."
+        ]
+      }
+    ]
+  },
+  "5": {
+    "title": "Pendidikan Agama Islam & Budi Pekerti - Kelas 5 Semester 1",
+    "author": "Di Buat Oleh : Azis Fatoni, S.Pd.I",
+    "cp": "Kurikulum Merdeka Berbasis CP 020 Tahun 2026",
+    "pdfFile": "materi/Materi_PAI_Kelas_5_Semester_1.pdf",
+    "chapters": [
+      {
+        "id": "k5_b1",
+        "number": "BAB 1",
+        "title": "Hukum Bacaan Mim Sukun & Kandungan Surah Al-'Asr",
+        "icon": "📖",
+        "tujuan": [
+          "Mengidentifikasi 3 hukum bacaan Mim Sukun (Idzhar Syafawi, Ikhfa Syafawi, Idgham Mimi)",
+          "Membaca Surah Al-'Asr dengan tajwid yang tepat dan menghafalnya",
+          "Memahami pentingnya memanfaatkan waktu agar tidak menjadi orang yang merugi"
+        ],
+        "ringkasan": [
+          {
+            "sub": "1. Tiga Hukum Mim Sukun (مْ)",
+            "isi": "1. Ikhfa Syafawi: Mim sukun bertemu huruf ب (ba). Dibaca samar di bibir disertai dengung 2 harakat (contoh: تَرْمِيهِمْ بِحِجَارَةٍ).\n2. Idgham Mimi / Mutamatsilain: Mim sukun bertemu huruf م (mim). Dibaca melebur dengan dengung jelas (contoh: فِي قُلُوبِهِمْ مَرَضٌ).\n3. Idzhar Syafawi: Mim sukun bertemu seluruh huruf hijaiyah selain mim dan ba (26 huruf). Dibaca jelas dan terang di bibir tanpa dengung sama sekali."
+          },
+          {
+            "sub": "2. Surah Al-'Asr (Demi Masa)",
+            "isi": "Surah ke-103 terdiri atas 3 ayat. Allah bersumpah demi waktu bahwa semua manusia berada dalam kerugian, KECUALI 4 golongan:\n1. Orang yang beriman kepada Allah\n2. Orang yang beramal saleh (mengerjakan kebaikan)\n3. Orang yang saling menasihati dalam kebenaran\n4. Orang yang saling menasihati dalam kesabaran."
+          }
+        ],
+        "poinPenting": [
+          "Ikhfa Syafawi hurufnya hanya satu, yaitu ب (ba).",
+          "Idgham Mimi hurufnya hanya satu, yaitu م (mim).",
+          "Waktu ibarat pedang; jika kita tidak mengisinya dengan kebaikan, waktu akan memotong kita dalam kerugian."
+        ]
+      },
+      {
+        "id": "k5_b2",
+        "number": "BAB 2",
+        "title": "Asmaul Husna: Al-Halim, Asy-Syakur, Al-Hakim, Al-Wadud",
+        "icon": "✨",
+        "tujuan": [
+          "Menjelaskan arti Al-Halim, Asy-Syakur, Al-Hakim, dan Al-Wadud",
+          "Meneladani sifat penyantun, pandai bersyukur, bertindak bijaksana, dan penuh kasih sayang"
+        ],
+        "ringkasan": [
+          {
+            "sub": "1. Al-Halim (الحَلِيمُ)",
+            "isi": "Artinya: Allah Maha Penyantun dan Penyabar. Allah tidak terburu-buru menghukum orang yang berbuat dosa, melainkan memberi kesempatan untuk sadar dan bertaubat. Teladan: Mampu menahan amarah dan bersikap tenang."
+          },
+          {
+            "sub": "2. Asy-Syakur (الشَّكُورُ)",
+            "isi": "Artinya: Allah Maha Menghargai dan Membalas Kebaikan. Allah melipatgandakan pahala kebaikan sekecil apa pun dari hamba-Nya. Teladan: Pandai berterima kasih kepada sesama dan bersyukur atas nikmat."
+          },
+          {
+            "sub": "3. Al-Hakim (الحَكِيمُ)",
+            "isi": "Artinya: Allah Maha Bijaksana. Segala ketetapan dan penciptaan Allah sarat dengan hikmah yang sempurna. Teladan: Bertindak adil, tidak ceroboh, dan memutuskan perkara dengan bijak."
+          },
+          {
+            "sub": "4. Al-Wadud (الوَدُودُ)",
+            "isi": "Artinya: Allah Maha Mencintai dan Menyayangi hamba-hamba-Nya yang beriman. Teladan: Suka menjalin persahabatan, peduli kepada orang yang kesusahan, dan menebar kasih sayang."
+          }
+        ],
+        "poinPenting": [
+          "Orang kuat bukanlah orang yang jago berkelahi, melainkan orang yang mampu mengendalikan hawa nafsunya saat marah (meneladani Al-Halim).",
+          "Barang siapa tidak berterima kasih kepada manusia, maka ia belum bersyukur kepada Allah (meneladani Asy-Syakur).",
+          "Kasih sayang kepada sesama muslim mendatangkan cinta dari Allah Al-Wadud."
+        ]
+      },
+      {
+        "id": "k5_b3",
+        "number": "BAB 3",
+        "title": "Akhlak kepada Allah Swt.: Doa & Tawakal",
+        "icon": "🤲",
+        "tujuan": [
+          "Menjelaskan hakikat dan adab memanjatkan doa kepada Allah Swt.",
+          "Memahami hubungan antara ikhtiar (usaha maksimal) dan tawakal (berserah diri)",
+          "Membiasakan berdoa dan berprasangka baik atas semua ketetapan Allah"
+        ],
+        "ringkasan": [
+          {
+            "sub": "1. Hakikat Doa (Ad-Du'a)",
+            "isi": "Doa adalah memohon pertolongan dan kebaikan kepada Allah Swt. Rasulullah saw. bersabda: 'Doa adalah otak/inti dari ibadah'. Adab berdoa: ikhlas, diawali hamdalah dan shalawat, menghadap kiblat, merendahkan hati, dan yakin doa akan dikabulkan."
+          },
+          {
+            "sub": "2. Hubungan Ikhtiar dan Tawakal",
+            "isi": "• Ikhtiar: Berusaha sungguh-sungguh mengerahkan seluruh kemampuan terbaik (misal: belajar giat sebelum ujian).\n• Tawakal: Menyerahkan segala hasil akhir keputusan kepada kebijaksanaan Allah Swt. setelah berikhtiar maksimal. Tawakal bukan berarti pasrah tanpa berusaha."
+          }
+        ],
+        "poinPenting": [
+          "Doa tanpa ikhtiar adalah sia-sia, sedangkan ikhtiar tanpa doa adalah bentuk kesombongan.",
+          "Waktu mustajab berdoa: antara azan dan iqamah, saat sujud shalat, dan sepertiga malam terakhir.",
+          "Orang yang bertawakal hatinya tenang dan tidak mudah putus asa jika menghadapi kegagalan."
+        ]
+      },
+      {
+        "id": "k5_b4",
+        "number": "BAB 4",
+        "title": "Puasa Wajib dan Puasa Sunah beserta Hikmahnya",
+        "icon": "🌙",
+        "tujuan": [
+          "Menjelaskan syarat, rukun, dan pembatal puasa",
+          "Membedakan macam puasa wajib (Ramadan, Kafarat, Nazar) dan puasa sunah (Senin-Kamis, Arafah, Syawal, Asyura)",
+          "Menghayati hikmah puasa bagi kesehatan, disiplin, dan empati sosial"
+        ],
+        "ringkasan": [
+          {
+            "sub": "1. Pengertian dan Rukun Puasa",
+            "isi": "Puasa (Shiyam) secara bahasa artinya menahan diri. Menurut syariat adalah menahan diri dari makan, minum, dan hal-hal yang membatalkannya sejak terbit fajar (Subuh) hingga terbenam matahari (Maghrib) dengan niat karena Allah Swt. Rukun puasa ada dua: Niat dan Menahan diri dari hal yang membatalkan."
+          },
+          {
+            "sub": "2. Macam-Macam Puasa",
+            "isi": "• Puasa Wajib: Puasa Ramadan (sebulan penuh), Puasa Nazar (karena janji), Puasa Kafarat (penebus denda).\n• Puasa Sunah: Puasa Senin dan Kamis, Puasa 6 hari di bulan Syawal, Puasa Arafah (9 Zulhijah), Puasa Tasu'a & Asyura (9 & 10 Muharram).\n• Waktu Diharamkan Berpuasa: Hari Raya Idul Fitri (1 Syawal), Hari Raya Idul Adha (10 Zulhijah), dan Hari Tasyrik (11, 12, 13 Zulhijah)."
+          },
+          {
+            "sub": "3. Hikmah Ibadah Puasa",
+            "isi": "Meningkatkan ketakwaan kepada Allah, melatih kesabaran dan kejujuran, merasakan penderitaan fakir miskin yang kelaparan (menumbuhkan empati), serta menyehatkan organ pencernaan."
+          }
+        ],
+        "poinPenting": [
+          "Dalil kewajiban puasa ada dalam QS. Al-Baqarah ayat 183 (tujuannya agar menjadi orang yang bertakwa).",
+          "Berbuka puasa disunahkan menyegerakan dengan makanan manis seperti kurma atau air putih.",
+          "Makan sahur memiliki keberkahan besar."
+        ]
+      },
+      {
+        "id": "k5_b5",
+        "number": "BAB 5",
+        "title": "Kepemimpinan Nabi Muhammad saw. di Madinah & Piagam Madinah",
+        "icon": "🏛️",
+        "tujuan": [
+          "Menceritakan peristiwa Hijrah Nabi dari Makkah ke Yatsrib (Madinah)",
+          "Menjelaskan langkah awal Nabi membangun masyarakat Madinah (Membangun Masjid Nabawi & Mempersaudarakan Muhajirin-Anshar)",
+          "Meneladani nilai toleransi dan keadilan dalam Piagam Madinah"
+        ],
+        "ringkasan": [
+          {
+            "sub": "1. Peristiwa Hijrah ke Madinah",
+            "isi": "Akibat tekanan kaum kafir Quraisy, Nabi Muhammad saw. dan Abu Bakar berhijrah menuju kota Madinah (dahulu bernama Yatsrib). Kedatangan Rasulullah disambut meriah dan penuh suka cita dengan senandung Thala'al Badru 'Alayna."
+          },
+          {
+            "sub": "2. Tiga Langkah Strategis Rasulullah di Madinah",
+            "isi": "1. Membangun Masjid Nabawi: Sebagai pusat ibadah, tempat musyawarah, pusat pendidikan, dan pembinaan masyarakat.\n2. Mempersaudarakan Kaum Muhajirin (pendatang dari Makkah) dan Kaum Anshar (penduduk asli Madinah): Membangun persaudaraan atas dasar iman (Ukhuwah Islamiyah) yang sangat erat saling tolong-menolong.\n3. Merumuskan Piagam Madinah (Mitsaqul Madinah): Perjanjian konstitusi tertulis pertama yang menjamin kebebasan beragama, hak hidup bersama secara damai, toleransi antar suku dan umat Yahudi, serta kewajiban bersama membela Madinah."
+          }
+        ],
+        "poinPenting": [
+          "Kaum Muhajirin adalah muslim yang hijrah meninggalkan harta di Makkah.",
+          "Kaum Anshar adalah muslim Madinah yang dengan tulus menolong dan berbagi rumah dengan kaum Muhajirin.",
+          "Piagam Madinah membuktikan bahwa Islam menjunjung tinggi hak asasi, toleransi, dan persatuan dalam keberagaman."
+        ]
+      }
+    ]
+  },
+  "6": {
+    "title": "Pendidikan Agama Islam & Budi Pekerti - Kelas 6 Semester 1",
+    "author": "Di Buat Oleh : Azis Fatoni, S.Pd.I",
+    "cp": "Kurikulum Merdeka Berbasis CP 020 Tahun 2026",
+    "pdfFile": "materi/Materi_PAI_Kelas_6_Semester_1.pdf",
+    "chapters": [
+      {
+        "id": "k6_b1",
+        "number": "BAB 1",
+        "title": "Hukum Tajwid Ghunnah & Kandungan Surah Al-Insyirah",
+        "icon": "📖",
+        "tujuan": [
+          "Menjelaskan pengertian hukum bacaan Ghunnah Musyaddadah dan cara membacanya",
+          "Membaca, menerjemahkan, dan menghafal Surah Al-Insyirah secara tartil",
+          "Memahami hikmah bahwa bersama kesulitan pasti ada kemudahan"
+        ],
+        "ringkasan": [
+          {
+            "sub": "1. Hukum Bacaan Ghunnah Musyaddadah",
+            "isi": "Ghunnah secara bahasa artinya dengung. Dalam tajwid, Ghunnah terjadi apabila ada huruf Nun bertasydid (نّ) atau Mim bertasydid (مّ). Cara membaca: ditahan dan didengungkan melalui pangkal hidung (Al-Khaisyum) selama 2 sampai 3 harakat (contoh: إِنَّ, ثُمَّ)."
+          },
+          {
+            "sub": "2. Kandungan Surah Al-Insyirah (Kelapangan Dada)",
+            "isi": "Surah ke-94 terdiri dari 8 ayat. Allah menghibur dan melapangkan dada Nabi Muhammad saw., mengangkat beban berat dakwah, serta meninggikan derajat beliau. Pesan penting:\n• Bersama kesulitan pasti ada kemudahan (diulang dua kali dalam ayat 5 & 6 untuk memberi keyakinan kuat).\n• Apabila telah selesai mengerjakan suatu urusan, bersegeralah bekerja keras mengerjakan urusan lainnya dengan sungguh-sungguh (etos kerja tinggi).\n• Hanya kepada Allah hendaknya kita berharap dan menggantungkan cita-cita."
+          }
+        ],
+        "poinPenting": [
+          "Huruf Ghunnah Musyaddadah adalah Nun Tasydid (نّ) dan Mim Tasydid (مّ).",
+          "Tidak ada kesulitan yang abadi; optimisme adalah ciri kepribadian seorang mukmin sejati.",
+          "Siswa tidak boleh bermalas-malasan; selesaikan tugas sekolah lalu manfaatkan waktu untuk hal bermanfaat lainnya."
+        ]
+      },
+      {
+        "id": "k6_b2",
+        "number": "BAB 2",
+        "title": "Asmaul Husna: Al-Waliy, Al-Hamid, Al-'Adl, As-Sabur",
+        "icon": "✨",
+        "tujuan": [
+          "Memahami dan meneladani Asmaul Husna Al-Waliy, Al-Hamid, Al-'Adl, dan As-Sabur",
+          "Menerapkan sikap gemar menolong, selalu memuji Allah, berlaku adil, dan sabar menghadapi ujian"
+        ],
+        "ringkasan": [
+          {
+            "sub": "1. Al-Waliy (الوَلِيُّ)",
+            "isi": "Artinya: Allah Maha Melindungi dan Menolong hamba-hamba-Nya yang beriman. Teladan: Menjadi pelindung bagi teman yang lemah dan tidak melakukan perundungan (bullying)."
+          },
+          {
+            "sub": "2. Al-Hamid (الحَمِيدُ)",
+            "isi": "Artinya: Allah Maha Terpuji. Allah memiliki segala sifat terpuji tanpa cela. Teladan: Senantiasa membasahi lisan dengan hamdalah (Alhamdulillah) dan menjaga akhlak agar terpuji."
+          },
+          {
+            "sub": "3. Al-'Adl (العَدْلُ)",
+            "isi": "Artinya: Allah Maha Adil. Menempatkan segala sesuatu secara tepat dan tidak pernah menzalimi hamba-Nya. Teladan: Menegakkan kebenaran, tidak memihak yang salah, dan membagi hak secara adil."
+          },
+          {
+            "sub": "4. As-Sabur (الصَّبُورُ)",
+            "isi": "Artinya: Allah Maha Sabar. Allah tidak tergesa-gesa membalas kejahatan manusia melainkan memberi tenggang waktu. Teladan: Sabar belajar, sabar menahan emosi, dan sabar ketika mendapat musibah."
+          }
+        ],
+        "poinPenting": [
+          "Meneladani Al-Waliy: menjadi teman yang setia dan suka menolong.",
+          "Keadilan Allah sempurna dan akan diperlihatkan di Yaumul Mahsyar.",
+          "Sabar adalah separuh dari keimanan, pahala orang sabar tanpa batas (QS. Az-Zumar: 10)."
+        ]
+      },
+      {
+        "id": "k6_b3",
+        "number": "BAB 3",
+        "title": "Akhlak Terpuji kepada Tetangga & Non-Muslim",
+        "icon": "🤝",
+        "tujuan": [
+          "Menjelaskan hak-hak tetangga dalam pandangan syariat Islam",
+          "Menerapkan prinsip toleransi (Tasamuh) kepada pemeluk agama lain (Non-Muslim)",
+          "Menghindari sikap diskriminasi dan menjalin kerukunan hidup bermasyarakat"
+        ],
+        "ringkasan": [
+          {
+            "sub": "1. Hak dan Adab Bertetangga",
+            "isi": "Tetangga adalah orang yang rumahnya berdekatan dengan rumah kita hingga 40 rumah ke setiap arah. Rasulullah saw. bersabda: 'Barang siapa beriman kepada Allah dan hari akhir, hendaklah ia memuliakan tetangganya'. Adab: tidak menyalakan musik terlalu keras, menyapa ramah, menjenguk bila sakit, dan saling mengantarkan makanan."
+          },
+          {
+            "sub": "2. Toleransi kepada Non-Muslim (Tasamuh)",
+            "isi": "Islam mengajarkan toleransi sosial yang indah: hidup berdampingan secara damai, menghargai perbedaan, dan berbuat baik dalam urusan kemanusiaan. Namun dalam hal akidah dan ibadah, berlaku prinsip tegas: 'Lakum dīnukum waliyadīn' (Untukmu agamamu, dan untukku agamaku - QS. Al-Kafirun)."
+          }
+        ],
+        "poinPenting": [
+          "Menyakiti tetangga adalah tanda lemahnya keimanan seseorang.",
+          "Toleransi dalam Islam sebatas muamalah (sosial kemasyarakatan), bukan mencampuradukkan akidah atau ritual ibadah.",
+          "Kerukunan antarumat beragama adalah kunci keutuhan bangsa Indonesia."
+        ]
+      },
+      {
+        "id": "k6_b4",
+        "number": "BAB 4",
+        "title": "Mengenal Zakat Fitrah, Zakat Mal, Infak, dan Sedekah",
+        "icon": "🌾",
+        "tujuan": [
+          "Membedakan konsep Zakat Fitrah dan Zakat Mal beserta nisab dan haulnya",
+          "Mengetahui 8 golongan yang berhak menerima zakat (Asnaf)",
+          "Membiasakan gemar berinfak dan bersedekah sejak usia dini"
+        ],
+        "ringkasan": [
+          {
+            "sub": "1. Zakat Fitrah (Zakat Jiwa)",
+            "isi": "Zakat yang wajib dikeluarkan setiap muslim menjelang Hari Raya Idul Fitri untuk membersihkan diri dan memberi makan kaum miskin. Kadarnya: 1 sha' atau 2,5 kg / 3,5 liter makanan pokok (beras) per jiwa."
+          },
+          {
+            "sub": "2. Zakat Mal (Zakat Harta)",
+            "isi": "Zakat atas harta kekayaan (emas, perak, perdagangan, pertanian, peternakan) yang telah mencapai syarat nisab (batas minimal) dan haul (tersimpan selama satu tahun). Kadarnya umumnya 2,5%."
+          },
+          {
+            "sub": "3. Delapan Golongan Penerima Zakat (8 Asnaf)",
+            "isi": "Tercantum dalam QS. At-Taubah ayat 60:\n1. Fakir (sangat tidak punya penghasilan)\n2. Miskin (punya penghasilan tapi tidak cukup)\n3. Amil (petugas pengelola zakat)\n4. Mualaf (orang yang baru masuk Islam)\n5. Riqab (memerdekakan budak)\n6. Gharimin (orang yang terlilit utang demi kebaikan)\n7. Fisabilillah (orang yang berjuang di jalan Allah)\n8. Ibnu Sabil (musafir yang kehabisan bekal)."
+          },
+          {
+            "sub": "4. Infak dan Sedekah",
+            "isi": "• Infak: Mengeluarkan sebagian harta untuk kebaikan tanpa batas waktu dan tanpa ukuran nisab.\n• Sedekah: Cakupannya lebih luas, bisa berupa harta, senyum ramah, tenaga, maupun kata-kata yang baik."
+          }
+        ],
+        "poinPenting": [
+          "Zakat hukumnya wajib (Rukun Islam ketiga), sedangkan sedekah hukumnya sunah.",
+          "Zakat tidak boleh diberikan kepada orang kaya, orang tua kandung, atau anak kandung.",
+          "Sedekah tidak akan mengurangi harta, melainkan menambah keberkahan dan menolak bala."
+        ]
+      },
+      {
+        "id": "k6_b5",
+        "number": "BAB 5",
+        "title": "Kisah dan Jasa Khalifah Abu Bakar Ash-Shiddiq & Umar bin Khattab",
+        "icon": "👑",
+        "tujuan": [
+          "Menceritakan kepemimpinan Khalifah Abu Bakar Ash-Shiddiq (ketegasan akidah & kodifikasi Al-Qur'an)",
+          "Menceritakan kepemimpinan Khalifah Umar bin Al-Khattab (keberanian, keadilan, & pencetusan kalender Hijriah)",
+          "Meneladani sifat jujur, sederhana, dan bertanggung jawab para Khulafaur Rasyidin"
+        ],
+        "ringkasan": [
+          {
+            "sub": "1. Khalifah Abu Bakar Ash-Shiddiq r.a. (Khalifah Pertama)",
+            "isi": "Sahabat terdekat Nabi yang bergelar Ash-Shiddiq (karena langsung membenarkan peristiwa Isra Mi'raj). Jasa besar beliau: menumpas nabi-nabi palsu (seperti Musailamah Al-Kadzab), menertibkan orang yang enggan membayar zakat, dan memprakarsai pembukuan/kodifikasi Al-Qur'an pertama kali (diusulkan oleh Umar bin Khattab) karena banyak penghafal Al-Qur'an yang gugur di Perang Yamamah."
+          },
+          {
+            "sub": "2. Khalifah Umar bin Khattab r.a. (Khalifah Kedua)",
+            "isi": "Dijuluki Al-Faruq (pembeda antara yang haq dan batil) dan Amirul Mukminin. Memimpin dengan sangat adil, tegas, namun berhati lembut dan hidup sangat sederhana. Jasa besar beliau: menetapkan penanggalan Kalender Hijriah dimulai dari peristiwa Hijrah Nabi, membentuk baitul mal, mendirikan pos keamanan, dan patroli malam memanggul sendiri karung gandum untuk rakyatnya yang kelaparan."
+          }
+        ],
+        "poinPenting": [
+          "Khulafaur Rasyidin adalah para pemimpin yang lurus dan mendapat petunjuk pengganti Rasulullah saw.",
+          "Karakter utama Abu Bakar: sangat dermawan, lembut namun teguh mempertahankan kebenaran.",
+          "Karakter utama Umar bin Khattab: pemberani, adil tanpa pandang bulu, dan bertanggung jawab penuh atas rakyatnya."
+        ]
+      }
+    ]
+  }
+}
